@@ -1,0 +1,6 @@
+{
+  "name": "Aangan",
+  "description": "Verified daily cooks & cleaners exclusively in Purba Medinipur district, West Bengal (mainly Haldia & Tamluk) with Classical and body-camera secured Premium editions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

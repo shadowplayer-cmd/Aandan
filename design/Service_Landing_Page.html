@@ -1,0 +1,409 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aangan — Verified Daily Cooking &amp; Cleaning in Tier-3 Cities</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="76196d3ac0c9b083===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#973319',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#B84A2E',
+        'on-primary-container': '#FFECE8',
+        'secondary': '#2D694D',
+        'on-secondary': '#FFFFFF',
+        'secondary-container': '#AEEDCA',
+        'on-secondary-container': '#105137',
+        'tertiary': '#005E6E',
+        'on-tertiary': '#FFFFFF',
+        'tertiary-container': '#D8F6FF',
+        'on-tertiary-container': '#003640',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFDAD6',
+        'on-error-container': '#93000A',
+        'background': '#FCF9F4',
+        'on-background': '#1C1C19',
+        'surface': '#FCF9F4',
+        'surface-dim': '#DCDAD5',
+        'surface-bright': '#FCF9F4',
+        'surface-container-lowest': '#FFFFFF',
+        'surface-container-low': '#F6F3EE',
+        'surface-container': '#F0EDE9',
+        'surface-container-high': '#EBE8E3',
+        'surface-container-highest': '#E5E2DD',
+        'on-surface': '#1C1C19',
+        'surface-variant': '#FBDCD4',
+        'on-surface-variant': '#57423D',
+        'outline': '#8B716B',
+        'outline-variant': '#DEC0B9',
+        'inverse-surface': '#31302D',
+        'inverse-on-surface': '#F3F0EB',
+        'inverse-primary': '#FFB4A2',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '20px',
+        'xl': '28px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Space Grotesk"', 'sans-serif'],
+        'headline': ['"Space Grotesk"', 'sans-serif'],
+        'title': ['"Space Grotesk"', 'sans-serif'],
+        'body': ['"Work Sans"', 'sans-serif'],
+        'label': ['"Work Sans"', 'sans-serif'],
+        'mono': ['"Space Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['52px', { lineHeight: '58px', letterSpacing: '-1px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.25px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@600;700&amp;family=Work+Sans:wght@400;600&amp;family=Space+Mono:wght@400;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Shared Top Navigation -->
+    <header class="sticky top-0 z-30 bg-surface border-b border-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-xl py-gutter-md flex items-center justify-between gap-gutter-lg">
+        <a href="../landing/ServiceLanding.html" class="flex items-center gap-gutter-sm shrink-0">
+          <span class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-primary text-on-primary">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">home_work</span>
+          </span>
+          <span class="flex flex-col">
+            <span class="font-headline text-title-lg text-on-surface" data-design-text-token="title-lg">Aangan</span>
+            <span class="font-mono text-mono-sm text-on-surface-variant" data-design-text-token="mono-sm">TIER-3 HOME CARE</span>
+          </span>
+        </a>
+
+        <nav aria-label="Primary navigation" class="hidden md:flex items-center gap-gutter-xl">
+          <a href="../landing/ServiceLanding.html" class="font-label text-label-lg text-primary border-b-2 border-primary py-1" data-design-text-token="label-lg">Home</a>
+          <a href="../editions-comparison/EditionsComparison.html" class="font-label text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-state-change ease-state-change py-1" data-design-text-token="label-lg">Classical vs. Premium</a>
+          <a href="../worker-booking/WorkerBooking.html" class="font-label text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-state-change ease-state-change py-1" data-design-text-token="label-lg">Book a worker</a>
+          <a href="../safety-portal/SafetyCameraPortal.html" class="font-label text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-state-change ease-state-change py-1" data-design-text-token="label-lg">Safety portal</a>
+        </nav>
+
+        <div class="flex items-center gap-gutter-md shrink-0">
+          <!-- COMPONENT: button-primary -->
+          <a href="../worker-booking/WorkerBooking.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm rounded-full bg-primary px-gutter-lg py-3 text-on-primary transition-colors duration-state-change ease-state-change hover:bg-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">
+            <span class="font-label text-label-lg" data-design-text-token="label-lg">Book trial visit</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-1">
+      <!-- Hero Section: City-First Search + Camera-Verified Visual -->
+      <section class="max-w-7xl mx-auto px-gutter-xl py-section grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+        <div class="lg:col-span-7 flex flex-col gap-gutter-lg">
+          <div class="inline-flex items-center gap-gutter-sm self-start rounded-full bg-secondary-container px-gutter-md py-1.5 text-on-secondary-container">
+            <span class="material-symbols-outlined text-label-lg" aria-hidden="true">verified_user</span>
+            <span class="font-label text-label-sm" data-design-text-token="label-sm">Serving 24+ Tier-3 cities including Indore, Jaipur &amp; Nashik</span>
+          </div>
+
+          <h1 class="font-display text-display-lg-mobile md:text-display-lg text-on-surface text-balance" data-design-text-token="display-lg">
+            Trusted daily cooks &amp; cleaners for your home.
+          </h1>
+
+          <p class="font-body text-body-lg text-on-surface-variant max-w-prose text-pretty" data-design-text-token="body-lg">
+            Choose our Classical Edition for police-verified daily help, or upgrade to Premium Edition where every worker wears a shift body-camera for live family peace of mind.
+          </p>
+
+          <!-- City-First Quick Match Bar -->
+          <form id="quickMatchForm" class="rounded-lg bg-surface-container-lowest p-gutter-lg shadow-sm grid grid-cols-1 md:grid-cols-4 gap-gutter-md items-end">
+            <div class="flex flex-col gap-gutter-xs">
+              <label for="citySelect" class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">Your city</label>
+              <select id="citySelect" class="rounded-md bg-surface-container-low border-outline-variant text-body-md text-on-surface px-3 py-2.5 focus:border-primary focus:ring-primary">
+                <option value="Indore">Indore</option>
+                <option value="Jaipur">Jaipur</option>
+                <option value="Nashik">Nashik</option>
+                <option value="Coimbatore">Coimbatore</option>
+                <option value="Lucknow">Lucknow</option>
+                <option value="Surat">Surat</option>
+              </select>
+            </div>
+
+            <div class="flex flex-col gap-gutter-xs">
+              <label for="serviceSelect" class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">Daily service</label>
+              <select id="serviceSelect" class="rounded-md bg-surface-container-low border-outline-variant text-body-md text-on-surface px-3 py-2.5 focus:border-primary focus:ring-primary">
+                <option value="Cooking + Cleaning">Cooking + Cleaning</option>
+                <option value="Daily Cooking">Daily Cooking</option>
+                <option value="Daily Cleaning">Daily Cleaning</option>
+              </select>
+            </div>
+
+            <div class="flex flex-col gap-gutter-xs">
+              <label for="editionSelect" class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">Edition</label>
+              <select id="editionSelect" class="rounded-md bg-surface-container-low border-outline-variant text-body-md text-on-surface px-3 py-2.5 focus:border-primary focus:ring-primary">
+                <option value="Premium">Premium (With Camera)</option>
+                <option value="Classical">Classical (Standard)</option>
+              </select>
+            </div>
+
+            <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="submit" class="inline-flex items-center justify-center gap-gutter-xs rounded-full bg-primary px-gutter-md py-3 text-on-primary transition-colors duration-state-change ease-state-change hover:bg-primary-container">
+              <span class="font-label text-label-lg" data-design-text-token="label-lg">Check slots</span>
+            </button>
+          </form>
+
+          <p id="quickMatchResult" class="font-body text-body-sm text-secondary hidden" role="status"></p>
+        </div>
+
+        <div class="lg:col-span-5 relative">
+          <div class="rounded-xl overflow-hidden bg-surface-container-low shadow-sm">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBkH_1pCmK-4jvNbVIS1ix4nhOsyrRtTv-_9FqzI0EnF30gaKN-d7XBboryeXb36u-0j3KJYl0NBxaLINlEHxQJJPh4D08IRJB15ilO1g8AzjAGC2OXlH4SFkzKvz3-x3Dosi8kYLq6OaL_E6-svwoVfh8p5pjQ1WHBqSu7nO9RIjHd2cHgoVy_UTEiS-_amhjhcv1lkroHYmHu_hYKx611nwIQL-ZqsYU8pqkTcvtWbofvnEKsAEwxI1M11Q" alt="Verified Aangan cook in a sunlit kitchen wearing a discreet chest-mounted body-camera" class="w-full h-96 object-cover" data-stitch-original-src="a50b5e611cffd6e5===../../images/hero_kitchen_worker.jpg">
+          </div>
+          <div class="mt-gutter-md rounded-lg bg-surface-container-lowest p-gutter-md shadow-sm flex items-center justify-between gap-gutter-md">
+            <div class="flex items-center gap-gutter-md">
+              <span class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-secondary-container text-on-secondary-container">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">videocam</span>
+              </span>
+              <div class="flex flex-col">
+                <span class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Premium Shift Body-Cam</span>
+                <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Active only inside your home</span>
+              </div>
+            </div>
+            <!-- COMPONENT: badge-success -->
+            <span data-component-id="badge-success" data-component-type="badge" data-component-variant="success" role="status" class="inline-flex items-center gap-gutter-xs rounded-full bg-secondary-container px-3 py-1 text-on-secondary-container shrink-0">
+              <span class="material-symbols-outlined text-label-sm" aria-hidden="true">lock</span>
+              <span class="font-mono text-mono-sm" data-design-text-token="mono-sm">ENCRYPTED</span>
+            </span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Worker Verification Strip -->
+      <section class="bg-surface-container-low border-y border-outline-variant">
+        <div class="max-w-7xl mx-auto px-gutter-xl py-gutter-xl grid grid-cols-2 md:grid-cols-4 gap-gutter-lg">
+          <div class="flex flex-col gap-gutter-xs">
+            <span class="font-headline text-headline-md text-primary tabular-nums" data-design-text-token="headline-md">100%</span>
+            <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Aadhaar &amp; local police verified workers</span>
+          </div>
+          <div class="flex flex-col gap-gutter-xs">
+            <span class="font-headline text-headline-md text-secondary tabular-nums" data-design-text-token="headline-md">7-Day</span>
+            <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Encrypted shift clip archive on Premium</span>
+          </div>
+          <div class="flex flex-col gap-gutter-xs">
+            <span class="font-headline text-headline-md text-on-surface tabular-nums" data-design-text-token="headline-md">24+</span>
+            <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Tier-3 &amp; growing towns covered daily</span>
+          </div>
+          <div class="flex flex-col gap-gutter-xs">
+            <span class="font-headline text-headline-md text-on-surface tabular-nums" data-design-text-token="headline-md">4.9 / 5</span>
+            <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Average rating across 18,400+ homes</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Classical vs. Premium Split Cards -->
+      <section class="max-w-7xl mx-auto px-gutter-xl py-section flex flex-col gap-gutter-xl">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md">
+          <div class="flex flex-col gap-gutter-xs">
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface text-balance" data-design-text-token="headline-lg">
+              Two clear editions built for household trust
+            </h2>
+            <p class="font-body text-body-md text-on-surface-variant max-w-prose" data-design-text-token="body-md">
+              Every worker is trained in daily Indian home cooking and cleaning. Pick the level of security oversight your family prefers.
+            </p>
+          </div>
+          <a href="../editions-comparison/EditionsComparison.html" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-sm rounded-full bg-surface-container-lowest border border-outline-variant px-gutter-lg py-3 text-on-surface transition-colors duration-state-change ease-state-change hover:bg-surface-container-low self-start">
+            <span class="font-label text-label-lg" data-design-text-token="label-lg">Full comparison</span>
+          </a>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-xl items-stretch">
+          <!-- Classical Edition Card -->
+          <!-- COMPONENT: card-action -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="rounded-lg bg-surface-container-lowest p-gutter-xl shadow-sm flex flex-col justify-between gap-gutter-lg h-full">
+            <div class="flex flex-col gap-gutter-md">
+              <div class="flex items-center justify-between gap-gutter-md">
+                <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center gap-gutter-xs rounded-full bg-surface-variant px-3 py-1 text-on-surface-variant">
+                  <span class="font-label text-label-sm" data-design-text-token="label-sm">Classical Edition</span>
+                </span>
+                <span class="font-headline text-headline-md text-on-surface tabular-nums" data-design-text-token="headline-md">₹3,500<span class="font-body text-body-sm text-on-surface-variant">/mo</span></span>
+              </div>
+              <h3 class="font-title text-title-lg text-on-surface" data-design-text-token="title-lg">Verified Daily Help</h3>
+              <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">
+                Dependable, background-verified cooks and cleaners for families who are home during the shift.
+              </p>
+              <ul class="flex flex-col gap-gutter-sm pt-gutter-sm border-t border-outline-variant">
+                <li class="flex items-center gap-gutter-sm font-body text-body-md text-on-surface">
+                  <span class="material-symbols-outlined text-title-md text-secondary" aria-hidden="true">check_circle</span>
+                  <span>Police, Aadhaar &amp; local reference verified</span>
+                </li>
+                <li class="flex items-center gap-gutter-sm font-body text-body-md text-on-surface">
+                  <span class="material-symbols-outlined text-title-md text-secondary" aria-hidden="true">check_circle</span>
+                  <span>OTP doorstep check-in &amp; checkout log</span>
+                </li>
+                <li class="flex items-center gap-gutter-sm font-body text-body-md text-on-surface">
+                  <span class="material-symbols-outlined text-title-md text-secondary" aria-hidden="true">check_circle</span>
+                  <span>Same-day replacement if worker is on leave</span>
+                </li>
+              </ul>
+            </div>
+            <footer>
+              <a href="../worker-booking/WorkerBooking.html?edition=classical" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="w-full inline-flex items-center justify-center rounded-full bg-surface-container-lowest border border-outline-variant px-gutter-lg py-3 text-on-surface transition-colors duration-state-change ease-state-change hover:bg-surface-container-low">
+                <span class="font-label text-label-lg" data-design-text-token="label-lg">Choose Classical</span>
+              </a>
+            </footer>
+          </article>
+
+          <!-- Premium Edition Card -->
+          <!-- COMPONENT: card-action -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="rounded-lg bg-surface-container-lowest p-gutter-xl shadow-sm ring-2 ring-secondary flex flex-col justify-between gap-gutter-lg h-full">
+            <div class="flex flex-col gap-gutter-md">
+              <div class="flex items-center justify-between gap-gutter-md">
+                <span data-component-id="badge-success" data-component-type="badge" data-component-variant="success" role="status" class="inline-flex items-center gap-gutter-xs rounded-full bg-secondary-container px-3 py-1 text-on-secondary-container">
+                  <span class="material-symbols-outlined text-label-sm" aria-hidden="true">videocam</span>
+                  <span class="font-label text-label-sm" data-design-text-token="label-sm">Premium Edition + Camera</span>
+                </span>
+                <span class="font-headline text-headline-md text-on-surface tabular-nums" data-design-text-token="headline-md">₹4,800<span class="font-body text-body-sm text-on-surface-variant">/mo</span></span>
+              </div>
+              <h3 class="font-title text-title-lg text-on-surface" data-design-text-token="title-lg">Body-Camera Secured Service</h3>
+              <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">
+                Built for working couples and elderly parents living alone. Every worker wears an active chest body-camera during the shift.
+              </p>
+              <ul class="flex flex-col gap-gutter-sm pt-gutter-sm border-t border-outline-variant">
+                <li class="flex items-center gap-gutter-sm font-body text-body-md text-on-surface">
+                  <span class="material-symbols-outlined text-title-md text-secondary" aria-hidden="true">videocam</span>
+                  <span>Chest-mounted body-camera active throughout shift</span>
+                </li>
+                <li class="flex items-center gap-gutter-sm font-body text-body-md text-on-surface">
+                  <span class="material-symbols-outlined text-title-md text-secondary" aria-hidden="true">shield_lock</span>
+                  <span>Live encrypted stream &amp; 7-day clip archive in app</span>
+                </li>
+                <li class="flex items-center gap-gutter-sm font-body text-body-md text-on-surface">
+                  <span class="material-symbols-outlined text-title-md text-secondary" aria-hidden="true">check_circle</span>
+                  <span>Everything in Classical + priority backup within 2 hrs</span>
+                </li>
+              </ul>
+            </div>
+            <footer class="flex items-center gap-gutter-md">
+              <a href="../worker-booking/WorkerBooking.html?edition=premium" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="w-full inline-flex items-center justify-center rounded-full bg-primary px-gutter-lg py-3 text-on-primary transition-colors duration-state-change ease-state-change hover:bg-primary-container">
+                <span class="font-label text-label-lg" data-design-text-token="label-lg">Choose Premium</span>
+              </a>
+            </footer>
+          </article>
+        </div>
+      </section>
+
+      <!-- Daily Cooking & Cleaning Services -->
+      <section class="bg-surface-container-low">
+        <div class="max-w-7xl mx-auto px-gutter-xl py-section flex flex-col gap-gutter-xl">
+          <div class="flex flex-col gap-gutter-xs">
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface" data-design-text-token="headline-lg">
+              Daily cooking &amp; cleaning routines
+            </h2>
+            <p class="font-body text-body-md text-on-surface-variant max-w-prose" data-design-text-token="body-md">
+              Trained for regional Tier-3 household kitchens, hygiene standards, and predictable morning or evening slots.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg items-stretch">
+            <!-- COMPONENT: card-elevated -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="rounded-lg bg-surface-container-lowest p-gutter-xl shadow-sm flex flex-col gap-gutter-md h-full">
+              <div class="inline-flex items-center justify-center w-12 h-12 rounded-full bg-surface-variant text-primary">
+                <span class="material-symbols-outlined text-headline-md" aria-hidden="true">skillet</span>
+              </div>
+              <header class="flex flex-col gap-gutter-xs">
+                <h3 class="font-title text-title-lg text-on-surface" data-design-text-token="title-lg">Daily Home Cooking</h3>
+                <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Morning &amp; evening meal slots available</p>
+              </header>
+              <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">
+                Fresh rotis, dal, sabzi, breakfast prep, and tiffin packing tailored to your family&#39;s spice and oil preferences, followed by full counter wipe-down.
+              </p>
+            </article>
+
+            <!-- COMPONENT: card-elevated -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="rounded-lg bg-surface-container-lowest p-gutter-xl shadow-sm flex flex-col gap-gutter-md h-full">
+              <div class="inline-flex items-center justify-center w-12 h-12 rounded-full bg-secondary-container text-on-secondary-container">
+                <span class="material-symbols-outlined text-headline-md" aria-hidden="true">cleaning_services</span>
+              </div>
+              <header class="flex flex-col gap-gutter-xs">
+                <h3 class="font-title text-title-lg text-on-surface" data-design-text-token="title-lg">Daily House Cleaning</h3>
+                <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">45 to 90-minute thorough daily visits</p>
+              </header>
+              <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">
+                Sweeping, disinfecting mopping, utensil washing, bathroom sanitization, and dusting across bedrooms and living areas using your preferred supplies.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Shared Footer -->
+    <footer class="bg-surface-container border-t border-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-xl py-gutter-xl flex flex-col md:flex-row items-start md:items-center justify-between gap-gutter-lg">
+        <div class="flex flex-col gap-gutter-xs">
+          <span class="font-headline text-title-md text-on-surface" data-design-text-token="title-md">Aangan Home Care</span>
+          <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Verified daily cooks &amp; cleaners across 24+ Tier-3 Indian cities.</span>
+        </div>
+        <div class="flex flex-wrap items-center gap-gutter-lg">
+          <a href="../editions-comparison/EditionsComparison.html" class="font-label text-label-sm text-on-surface-variant hover:text-on-surface">Classical vs. Premium</a>
+          <a href="../worker-booking/WorkerBooking.html" class="font-label text-label-sm text-on-surface-variant hover:text-on-surface">Book a worker</a>
+          <a href="../safety-portal/SafetyCameraPortal.html" class="font-label text-label-sm text-on-surface-variant hover:text-on-surface">Camera safety portal</a>
+          <span class="font-mono text-mono-sm text-on-surface-variant">HELPLINE: 1800-202-4490</span>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    document.getElementById('quickMatchForm').addEventListener('submit', function (e) {
+      e.preventDefault();
+      var city = document.getElementById('citySelect').value;
+      var service = document.getElementById('serviceSelect').value;
+      var edition = document.getElementById('editionSelect').value;
+      var result = document.getElementById('quickMatchResult');
+      result.textContent = '14 verified workers available in ' + city + ' for ' + service + ' (' + edition + ' Edition). Morning 7:30 AM & 9:00 AM slots open.';
+      result.classList.remove('hidden');
+    });
+  </script>
+
+
+</body></html>
